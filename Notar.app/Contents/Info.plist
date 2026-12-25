@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>Notar</string>
+	<key>CFBundleExecutable</key>
+	<string>Notar</string>
+	<key>CFBundleIconFile</key>
+	<string>Notar.icns</string>
+	<key>CFBundleIdentifier</key>
+	<string>local.notar.desktop</string>
+	<key>CFBundleName</key>
+	<string>Notar</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>13.0</string>
+	<key>NSCalendarsFullAccessUsageDescription</key>
+	<string>Show events in your daily note and match captures by time. Organizer never edits events.</string>
+	<key>NSCalendarsUsageDescription</key>
+	<string>Read your agenda for daily notes and capture matching.</string>
+	<key>NSDesktopFolderUsageDescription</key>
+	<string>Scan the Desktop for files you choose to organize.</string>
+	<key>NSDownloadsFolderUsageDescription</key>
+	<string>Read Downloads and file confident matches in your vault.</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>OrganizerPython</key>
+	<string>runtime/bin/python3</string>
+</dict>
+</plist>

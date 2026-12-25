@@ -1,0 +1,114 @@
+:root{--edge:#2a2a3a;--hot:#aab6ff;--ink:#ededf5;--muted:#ababbe;--bg:#0e0e12;--surface:#16161d;--tint:#272943;--brand:#5362b4}
+body,main{background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,sans-serif}
+body.chooser main{background:radial-gradient(ellipse at 50% 27%,#21213c,transparent 54%),var(--bg)}
+.gate{max-width:560px;margin:auto}
+.gate>img{width:104px;border-radius:24px}
+.gate h1{font-size:41px;letter-spacing:-1.6px;margin:14px 0 4px}
+.gate p{font-size:17px;margin:0 0 26px}
+.gate .line{gap:12px;margin:24px auto}
+.gate .line button{min-width:152px;height:44px;font-size:15px}
+.gate small{font-size:13px}
+.gate .vaults button{padding:14px;background:#1b1b25;margin:6px 0}
+aside{background:var(--surface);width:219px;padding:16px 12px}
+header img{border-radius:8px;width:32px}
+header button{overflow-wrap:anywhere}
+nav label{color:var(--muted);letter-spacing:.09em;font-size:11px;padding-top:20px}
+nav button{min-height:34px;padding:7px 10px;line-height:1.3;font-size:14px}
+nav button svg{color:#b8b9cd}
+nav button.selected,.entryLink.current{color:#e0e4ff;background:var(--tint)}
+nav button.selected svg{color:var(--hot)}
+main{padding:0 clamp(24px,4vw,72px) 44px}
+section{padding-top:32px}
+h1{font-size:30px;letter-spacing:-.035em}
+input,select,button,.field input,.field select,textarea{background:#20202a;border-color:var(--edge);color:var(--ink);border-radius:9px}
+button{transition:background-color .15s,color .15s}
+button:hover,nav button:hover,.entryLink:hover,.gate .vaults button:hover{background:#303041}
+button.primary,.toggle.on,.toggle.on:hover{background:var(--brand);color:white}
+button.primary:hover{background:#6473c4;color:white}
+.panel,.hero,.entry,.stat,dialog,pre,.response,#banner:not(:empty),.tile,.graphSettings,.universe,.notebook,.writer,.library,.welcome,.writer textarea,.writer .prose{background:var(--surface);color:var(--ink);border-color:var(--edge)}
+#banner.error{background:#511d28}
+.page5 main{padding:0 21px 12px}
+.page5 #app{padding-top:16px;max-width:none;display:flex;flex-direction:column;height:100%;min-height:510px}
+.page5 h1{font-size:23px;margin:0}
+.page5 .notebook{grid-template-columns:clamp(212px,22vw,324px) minmax(0,1fr);height:auto;min-height:380px;flex:1;border:1px solid var(--edge);border-radius:14px}
+.library{padding:14px 11px}
+.library .entryLink{border-radius:8px;padding:11px 9px;margin:2px 0}
+.library .entryLink span:nth-child(2){overflow-wrap:anywhere}
+.writer,.welcome,.writer textarea,.writer .prose{background:var(--bg)}
+.writer{padding:14px 16px;min-width:0}
+.writer .line{gap:6px;min-width:0}
+.writer .line strong{font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.writer textarea,.writer .prose{font:16px/1.68 -apple-system,BlinkMacSystemFont,sans-serif;min-height:0;flex:1;resize:none;border:0;padding:20px 4%;overflow:auto;overflow-wrap:anywhere}
+.writer textarea{font:14px/1.78 ui-monospace,Menlo,monospace}
+.writer .prose h1{font-size:30px}
+.writer .prose p{color:#d9d9e3}
+.writer .relations{border-top:1px solid var(--edge);max-height:112px;overflow:auto;font-size:13px}
+.duo{display:flex;flex:1;min-height:0;min-width:0}
+.duo>*{width:50%;min-width:0}
+.duo .prose{border-left:1px solid var(--edge)}
+.formatting{display:flex;align-items:center;flex-wrap:wrap;gap:2px;border-bottom:1px solid var(--edge);padding:5px 0}
+.formatting button{color:#cecee0;background:none;border:none;min-width:28px;padding:5px;font-size:14px;margin:0}
+.formatting button:hover{background:var(--tint);color:white}
+.formatting small{margin-left:auto;font-size:11px}
+.noSidebar aside,.focusNote .page5 aside,.focusNote .page5 .library,.focusNote .page5 .relations{display:none}
+.focusNote .page5 .notebook{display:flex;max-width:1040px;width:100%;margin-inline:auto}
+.focusNote .writer{flex:1}
+#commands{padding:12px;width:min(540px,92vw);max-height:64vh;border-radius:16px;box-shadow:0 22px 70px #0008}
+#commands input{width:100%;font-size:16px;padding:12px;cursor:text;margin-bottom:10px}
+#commands button{display:block;width:100%;background:transparent;text-align:left;border:0;margin:0;font-size:14px}
+#commands button:hover,#commands button:focus{background:var(--tint)}
+#commands::backdrop{background:#04041088;backdrop-filter:blur(4px)}
+body .paper{color:var(--hot);background:var(--tint)}
+body .welcome img{width:58px;border-radius:14px}
+body .welcome h2{font-size:23px;letter-spacing:-.5px}
+body .welcome p{max-width:380px}
+body .welcome .line{justify-content:center;flex-wrap:wrap}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+.noteTabs{display:flex;overflow:auto;gap:2px;min-height:32px;flex:none;margin-top:8px}
+.noteTabs button{border:none;background:transparent;color:var(--muted);font-size:12px;max-width:190px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:5px 9px;flex:none}
+.noteTabs button[aria-current],.noteTabs button:hover{background:var(--tint);color:var(--ink)}
+.focusNote .page5 .noteTabs{display:none}
+.page5 section>.line{height:auto;min-height:42px;padding:0;border:0}
+.page5 .notebook .writer{display:flex;flex-direction:column;overflow:auto;min-height:0}
+.page5 .notebook .writer #editor{min-height:145px;flex:1;color:var(--ink);background:var(--bg)}
+.page5 .notebook .writer .duo{min-height:180px}
+.page5 .notebook .writer .duo #editor{height:auto}
+@media(max-width:1090px){.page5:has(.duo) .library{display:none}.page5:has(.duo) .notebook{display:flex}.page5:has(.duo) .writer{flex:1}}
+body>aside{display:none!important}
+body.reactNotes>main{position:fixed;inset:0;pointer-events:none;z-index:6;background:none;padding:0}
+body.reactNotes #banner{pointer-events:auto}
+#notarReact{position:fixed;inset:0;z-index:3;background:#fff;line-height:normal}
+#notarReact[hidden],#macTools[hidden]{display:none!important}
+#macTools{display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:5;padding:14px 0;background:var(--bg);border-bottom:1px solid var(--edge)}
+#macTools button{color:var(--hot);background:transparent;border:0;font-size:15px}
+#macTools select{min-width:200px}
+body.nativeTool:not(.page10) section{padding-top:23px}
+body.nativeTool.page10 .universe{max-height:calc(100vh - 320px)}
+body.chooser main{background:#f6f6f3;color:#252525}
+.gate p,.gate small{color:#686864}
+.gate .vaults button,.gate .line button{background:white;color:#252525;border:1px solid #e6e6e2}
+.gate .vaults button:hover,.gate .line button:hover{background:#eeefc8}
+.gate .line button.primary{background:#d4d666;color:#292911}
+body.nativeTool:not(.darkMac){--bg:white;--surface:#f6f6f3;--ink:#252525;--muted:#686864;--hot:#686717;--tint:#eeefc8;--edge:#e6e6e2;--brand:#d4d666;color-scheme:light}
+.nativeTool:not(.darkMac) :is(button,input,textarea,select,.panel,pre,.hero,.badge,.stat,.response){background:#f6f6f3;color:#252525;border-color:#e6e6e2}
+.nativeTool:not(.darkMac) button:hover{background:#eeefc8}
+.nativeTool:not(.darkMac) :is(button.primary,.toggle.on){background:#d4d666;color:#292911}
+.nativeTool:not(.darkMac) .toggle:not(.on){background:#babbb8}
+.nativeTool:not(.darkMac) .plain{background:transparent;color:#686717}
+.nativeTool:not(.darkMac) .universe{background:#191a1e}
+
+/* Keep the workspace visible behind one consistent tool sheet. */
+body.nativeTool{background:transparent;display:block}
+body.nativeTool #notarReact{filter:brightness(.85);pointer-events:none}
+body.nativeTool>main{position:fixed;inset:10px 10px 10px auto;width:min(890px,calc(100vw - 85px));min-width:0;box-sizing:border-box;border-radius:18px;border:1px solid var(--edge);background:var(--bg);color:var(--ink);z-index:8;box-shadow:0 14px 55px #0002;overflow:auto;padding:0 26px 24px;font:14px -apple-system,BlinkMacSystemFont,sans-serif;line-height:1.45}
+body.nativeTool #app{max-width:100%;margin:0;padding:18px 0}
+body.nativeTool.darkMac{--bg:#1d1d1c;--surface:#242422;--edge:#383835;--ink:#f6f6f2;--muted:#b8b8af;--brand:#d4d666;--hot:#d7da80;--tint:#414229}
+body.nativeTool #macTools{background:var(--bg);padding:14px 0}
+body.nativeTool :is(input,textarea,select,button,.panel,.entry,.stat,.tile,.hero,.row,.field input,.response,pre){background:var(--surface);color:var(--ink);border-color:var(--edge);border-radius:10px;font-family:inherit}
+body.nativeTool :is(button.primary,.toggle.on){color:#292911;background:var(--brand)}
+body.nativeTool h1{font-size:24px;letter-spacing:-.8px}
+body.nativeTool h2{font-size:17px}
+body.nativeTool button:hover{background:var(--tint)}
+body.nativeTool .row{padding:12px;margin:4px 0}
+body.nativeTool .sub,body.nativeTool p{color:var(--muted)}

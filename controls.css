@@ -1,0 +1,105 @@
+.app:not(.light) {
+  --base: #0e0e12;
+  --side: #16161d;
+  --rail: #111117;
+  --active: #282e50;
+  --accent: #acbaff;
+}
+.app {
+  font-family: -apple-system, BlinkMacSystemFont, "Inter Variable", sans-serif;
+}
+.app button {
+  transition:
+    background-color 0.14s,
+    color 0.14s;
+}
+.app .primary {
+  background: #515fab;
+  color: white;
+}
+.app form {
+  overflow-y: auto;
+  max-height: 76vh;
+}
+.connect {
+  padding: 12px 1px;
+  border-top: 1px solid var(--line);
+  margin-top: 14px;
+}
+.connect h3 {
+  margin-top: 2px;
+}
+.connect label {
+  display: block;
+  margin-bottom: 7px;
+}
+.connect input,
+.connect select,
+.sort {
+  display: block;
+  width: 100%;
+  padding: 8px;
+  margin: 6px 0 10px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--side);
+  color: var(--fg);
+  font: inherit;
+}
+.analysis,
+.connect p,
+.tagger p {
+  font-size: 12px;
+  line-height: 1.55;
+  color: var(--sub);
+  overflow-wrap: anywhere;
+}
+.analysis textarea {
+  display: block;
+  background: var(--side);
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font-size: 12px;
+  width: 100%;
+  height: 120px;
+  resize: vertical;
+}
+.analysis button,
+.connect button {
+  color: var(--accent);
+  white-space: normal;
+}
+.connect [role="status"] {
+  margin: 8px 0;
+}
+.app button:disabled {
+  opacity: 0.55;
+  cursor: wait;
+}
+@media (max-width: 680px) {
+  .tools .crumb {
+    display: none;
+  }
+  .tools {
+    justify-content: space-between;
+  }
+  .tools button {
+    padding: 5px;
+  }
+  .library aside:not(.details) {
+    width: 40%;
+    min-width: 120px;
+  }
+  .library aside.previews:not(.details) {
+    width: 60%;
+    min-width: 150px;
+  }
+  .library header {
+    padding: 0 5px;
+    gap: 2px;
+  }
+  .library section {
+    padding: 6px;
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "tags": [
+    {"name": "AI", "parent": null, "description": "Artificial intelligence and intelligent systems.", "aliases": ["artificial intelligence", "machine learning"], "keywords": ["ai", "ml", "neural", "model"]},
+    {"name": "AI/LLM", "parent": "AI", "description": "Large language models, prompting, and LLM tooling.", "aliases": ["large language model", "llms"], "keywords": ["llm", "gpt", "langchain", "prompt", "rag", "transformer", "openai", "anthropic", "chatbot", "agent"]},
+    {"name": "AI/Robotics", "parent": "AI", "description": "Robots, drones, and physical AI systems.", "aliases": ["robot", "robots"], "keywords": ["robotics", "ros", "drone", "slam", "actuator", "sensor", "kinematics"]},
+    {"name": "AI/Automation", "parent": "AI", "description": "Automating tasks, workflows, and pipelines.", "aliases": ["automate"], "keywords": ["automation", "workflow", "pipeline", "cron", "zapier", "n8n", "scripting"]},
+    {"name": "Dev", "parent": null, "description": "Software development work.", "aliases": ["development", "coding", "programming"], "keywords": ["code", "software", "repo", "build"]},
+    {"name": "Dev/Languages", "parent": "Dev", "description": "Programming languages and their notes.", "aliases": ["language"], "keywords": ["python", "typescript", "javascript", "rust", "golang", "go", "swift", "java", "sql"]},
+    {"name": "Dev/Projects", "parent": "Dev", "description": "Personal and side software projects.", "aliases": ["side project", "personal project"], "keywords": ["project", "mvp", "portfolio", "prototype", "demo", "hackathon"]},
+    {"name": "Dev/GitHub", "parent": "Dev", "description": "GitHub, git workflow, and repositories.", "aliases": ["git"], "keywords": ["github", "pull request", "issue", "commit", "branch", "clone"]},
+    {"name": "Dev/UI-UX", "parent": "Dev", "description": "Interface and experience design.", "aliases": ["design"], "keywords": ["ui", "ux", "figma", "wireframe", "mockup", "frontend", "design system", "usability"]},
+    {"name": "Work", "parent": null, "description": "Professional and business matters.", "aliases": ["job", "career"], "keywords": ["office", "team", "boss", "colleague"]},
+    {"name": "Work/Startup", "parent": "Work", "description": "Startup building: ideas, funding, growth.", "aliases": ["startups"], "keywords": ["founder", "pitch", "funding", "investor", "vc", "y combinator", "product-market fit"]},
+    {"name": "Work/Company", "parent": "Work", "description": "Company operations, departments, and documents.", "aliases": ["companies"], "keywords": ["company", "department", "hr", "ops", "meeting", "client", "onboarding", "payroll", "nda", "invoice"]},
+    {"name": "Finance", "parent": null, "description": "Money matters: banking, budgets, investments.", "aliases": ["money", "financial"], "keywords": ["bank", "payment", "budget", "salary"]},
+    {"name": "Finance/Personal", "parent": "Finance", "description": "Personal budgeting, expenses, and taxes.", "aliases": ["personal finance"], "keywords": ["expense", "expenses", "savings", "tax", "rent", "investment", "emi", "insurance"]},
+    {"name": "Finance/Bank", "parent": "Finance", "description": "Bank statements, cards, and transactions.", "aliases": ["banking"], "keywords": ["statement", "account", "credit card", "iban", "transaction", "upi", "ifsc"]},
+    {"name": "Personal", "parent": null, "description": "Life outside work.", "aliases": ["life", "private"], "keywords": ["personal", "home", "family", "friends"]},
+    {"name": "Personal/Relationships", "parent": "Personal", "description": "Love, romance, and relationships.", "aliases": ["love", "romance", "relationship"], "keywords": ["dating", "partner", "anniversary", "girlfriend", "boyfriend", "date night"]},
+    {"name": "Personal/Books", "parent": "Personal", "description": "Reading and book notes.", "aliases": ["book", "reading"], "keywords": ["novel", "author", "book notes", "bookmarks", "library"]},
+    {"name": "Personal/Gym", "parent": "Personal", "description": "Working out and physical training.", "aliases": ["fitness", "workout"], "keywords": ["gym", "exercise", "training", "weights", "cardio", "reps", "protein"]},
+    {"name": "Personal/Style", "parent": "Personal", "description": "Dressing, outfits, and fashion.", "aliases": ["fashion", "dressing"], "keywords": ["outfit", "wardrobe", "clothes", "style", "sneakers", "lookbook"]},
+    {"name": "Personal/Skincare", "parent": "Personal", "description": "Skincare and grooming routines.", "aliases": ["skin care", "grooming"], "keywords": ["skincare", "sunscreen", "serum", "moisturizer", "routine", "acne"]}
+  ]
+}

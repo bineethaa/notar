@@ -1,0 +1,4 @@
+#!/bin/sh
+cd "$(dirname "$0")" || exit 1
+export ORGANIZER_REQUIRE_VAULT=1 PYTHONPATH="$PWD" PYTHONNOUSERSITE=1
+exec "$PWD/runtime/bin/python3" -B -m organizer.agent_server "$@"
